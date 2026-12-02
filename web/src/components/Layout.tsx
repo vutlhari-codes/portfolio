@@ -1,12 +1,15 @@
 import { Outlet } from "react-router";
+import Navbar from "./Navbar";
+import Footer from "./Footer";
 
-// Shared shell for every page. The navbar and footer slot in here next (F1 step 2).
 export default function Layout() {
   return (
     <div className="flex min-h-screen flex-col">
-      <main className="flex-1">
+      <Navbar />
+      <main className="mx-auto w-full max-w-5xl flex-1 px-6">
         <Outlet />
       </main>
+      <Footer />
     </div>
   );
 }
